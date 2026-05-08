@@ -6,6 +6,7 @@ export function ThemeToggle() {
   const [dark, setDark] = useState(false);
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setMounted(true);
     const stored = localStorage.getItem("velox-theme");
     const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;

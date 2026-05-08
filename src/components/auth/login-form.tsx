@@ -2,7 +2,7 @@
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
-import { login } from "@/app/actions/auth.actions";
+import { login } from "@/actions/auth.actions";
 
 const schema = z.object({
   email: z.string().email("Enter a valid email"),
@@ -28,7 +28,7 @@ export function LoginForm({ redirectTo }: { redirectTo: string }) {
       if (result?.error) {
         setError("root", { message: "Invalid email or password." });
       }
-    } catch (err: unknown) {
+    } catch {
       setError("root", { message: "An unexpected error occurred." });
     }
   }

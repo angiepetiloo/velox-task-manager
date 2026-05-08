@@ -1,5 +1,5 @@
 "use client";
-import { signInWithGoogle } from "@/app/actions/auth.actions";
+import { signInWithGoogle } from "@/actions/auth.actions";
 
 interface Props {
   redirectTo?: string;

@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { logout } from "@/app/actions/auth.actions";
+import { logout } from "@/actions/auth.actions";
 import { Layout, User, LogOut } from "lucide-react";
 
 const NAV_ITEMS = [

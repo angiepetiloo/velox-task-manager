@@ -4,7 +4,7 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { Layout, CheckSquare, Settings, LogOut, Zap } from 'lucide-react'
 import { clsx } from 'clsx'
-import { logout } from '@/app/actions/auth.actions'
+import { logout } from '@/actions/auth.actions'
 import { ThemeToggle } from '@/components/ui/theme-toggle'
 
 const navItems = [

@@ -2,7 +2,7 @@
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
-import { signUp } from "@/app/actions/auth.actions";
+import { signUp } from "@/actions/auth.actions";
 
 const schema = z.object({
   email: z.string().email("Enter a valid email"),

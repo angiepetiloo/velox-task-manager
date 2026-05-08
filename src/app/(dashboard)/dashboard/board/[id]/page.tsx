@@ -1,6 +1,6 @@
 import { getCachedBoardColumns } from '@/lib/data/columns'
 import { getCachedColumnTasks } from '@/lib/data/tasks'
-import { KanbanBoard } from '@/components/kanban/kanban-board'
+import { KanbanBoard } from '@/components/board/kanban-board'
 import { Metadata } from 'next'
 import { notFound, redirect } from 'next/navigation'
 import { createClient } from '@/lib/supabase/server'
@@ -64,7 +64,7 @@ export default async function BoardDetailPage({ params }: { params: Promise<{ id
         <h1 className="text-xl font-bold tracking-tight">Board View</h1>
       </header>
       <main className="flex-1 overflow-hidden py-8">
-        <KanbanBoard boardId={id} initialColumns={columnsWithTasks} />
+        <KanbanBoard initialColumns={columnsWithTasks} />
       </main>
     </div>
   )
