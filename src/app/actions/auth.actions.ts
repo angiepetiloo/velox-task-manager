@@ -72,10 +72,7 @@ export async function logout() {
 
   if (user) {
     // Clear all user-scoped cache before signing out
-    revalidateTag(`boards-${user.id}`);
-    revalidateTag(`columns-${user.id}`);
-    revalidateTag(`tasks-${user.id}`);
-    revalidateTag(`profile-${user.id}`);
+    revalidatePath("/", "layout");
   }
 
   await supabase.auth.signOut();
